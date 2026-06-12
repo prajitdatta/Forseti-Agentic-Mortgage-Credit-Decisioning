@@ -1,0 +1,5 @@
+# Forseti's core runs on the Python standard library, no dependencies required.
+# Install the optional extra only if you want Claude to author the rationales:
+#     pip install -e ".[llm]"
+# or:
+anthropic>=0.40.0

@@ -1,0 +1,11 @@
+personalIdentityNumber,debtRatio,ltv_%,sbab3mRate,ruleRecommendation,agentRecommendation,blockingFindings
+19850101-1234,5.38,80.0,3.15,Not approved,ESCALATE,Identity appears in more than one application
+19920312-5678,4.88,80.0,3.15,Approved,APPROVED,
+19781105-9876,5.22,80.0,3.15,Not approved,DECLINED,
+8501011234,5.0,80.0,3.15,Not approved,ESCALATE,Identity appears in more than one application
+19891212-ABCD,4.55,78.1,3.15,Approved,ESCALATE,"Identity number is not numeric | downPayment + loan (3,300,000) does not equal propertyValue (3,200,000); requires source verification"
+19750505-5555,4.86,79.5,3.15,Approved,APPROVED,
+20200101-9999,4.87,90.5,3.15,Approved,ESCALATE,"Applicant is 6, below the minimum age of 18 | downPayment + loan (2,200,000) does not equal propertyValue (2,100,000); requires source verification | LTV 90.5% exceeds the 90% regulatory cap"
+19830303-3333,5.9,90.0,3.15,Not approved,ESCALATE,"downPayment + loan (4,100,000) does not equal propertyValue (4,000,000); requires source verification"
+20000202-2222,4.67,75.0,3.15,Approved,APPROVED,
+19700101-0000,4.91,83.9,3.15,Approved,ESCALATE,Suspicious dummy suffix 0000; manual identity check required

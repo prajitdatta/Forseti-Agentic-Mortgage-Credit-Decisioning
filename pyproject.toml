@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forseti-credit-agent"
+version = "0.1.1"
+description = "Agentic mortgage credit decisioning with a deterministic policy core and an auditable trail."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Prajit Datta" }]
+keywords = ["credit-decisioning", "ai-agents", "mortgage", "fintech", "llm", "compliance", "rpa"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Financial and Insurance Industry",
+]
+dependencies = []  # the core runs on the Python standard library
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40.0"]
+
+[project.urls]
+Author = "https://github.com/prajitdatta"
+Repository = "https://github.com/prajitdatta/forseti"
+
+[project.scripts]
+forseti = "forseti.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
